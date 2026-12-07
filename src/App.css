@@ -1,0 +1,154 @@
+.content {
+    max-width: 1400px;
+    margin: 50px auto 0;
+}
+
+.rowpadding {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.leftcol,
+.rightcol {
+    flex: 1;
+    padding: 10px;
+    min-width: 280px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.container {
+    margin-bottom: 20px;
+}
+
+.display {
+    position: relative;
+    text-align: center;
+}
+
+.avatar {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+}
+
+.bottomleft {
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+    color: black;
+}
+
+.name {
+    font-size: 28px;
+}
+
+.icon {
+    margin-right: 10px;
+}
+
+.icon-large {
+    margin-right: 12px;
+    font-size: 25px;
+}
+
+.icon-small {
+    margin-right: 8px;
+}
+
+.largertext {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.skillbar,
+.languagebar {
+    background-color: #e0e0e0;
+    border-radius: 20px;
+    margin: 5px 0;
+    overflow: hidden;
+}
+
+.skillteal,
+.languageteal {
+    background-color: aquamarine;
+    height: 20px;
+    border-radius: 20px;
+    text-align: center;
+    color: #333;
+    line-height: 20px;
+    font-size: 12px;
+}
+
+.jobtitle {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.job-dates {
+    font-size: 1.1rem;
+    color: #00796b;
+}
+
+.job-title {
+    font-size: 1.1rem;
+}
+
+.greytext {
+    color: #555;
+}
+
+.padding-16 {
+    padding: 16px 0;
+}
+
+.teal-text {
+    color: #009688;
+}
+
+.tag {
+    background-color: #009688;
+    color: white;
+    border-radius: 15px;
+    padding: 3px 10px;
+}
+
+.marginbottom {
+    margin-bottom: 20px;
+}
+
+.footer {
+    background-color: #009688;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.icon-hover {
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .rowpadding {
+        flex-direction: column;
+    }
+
+    .leftcol,
+    .rightcol {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .content {
+        margin-top: 15px;
+    }
+}
